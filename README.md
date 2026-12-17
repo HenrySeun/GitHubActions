@@ -122,6 +122,4 @@ QA Automation | Software Testing | CI/CD | Project Management
 
 GitHub: [@HenrySeun](https://github.com/HenrySeun)
 
----
 
-*This project is part of my continuous learning and practical development in software testing, automation, and DevOps.*
