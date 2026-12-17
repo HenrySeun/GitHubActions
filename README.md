@@ -118,6 +118,7 @@ Potential areas for further development include:
 ## Author
 
 **Henry Seun**
+QA Automation | Software Testing | CI/CD | Project Management
 
 GitHub: [@HenrySeun](https://github.com/HenrySeun)
 
